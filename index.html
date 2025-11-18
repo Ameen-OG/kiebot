@@ -1,0 +1,322 @@
+<html>
+
+<head>
+    <title>Kiebot</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .container {
+        display: flex;
+        width: 100vw;
+        height: 100vh;
+        flex-direction: column;
+    }
+
+    .main {
+        background-color: #002759;
+        height: 75%;
+        width: 100%;
+        position: relative;
+    }
+
+    .content {
+        background-color: rgb(255, 255, 255, 0);
+        width: 400px;
+        height: 300px;
+        position: absolute;
+        left: 80px;
+        align-items: flex-start;
+
+    }
+
+    .content h1 {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: 13PX;
+        line-height: 40PX;
+    }
+
+    .content p {
+        line-height: 25PX;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+    }
+
+    button {
+        color: rgb(12, 12, 72);
+        font-size: 10;
+        font-weight: 900;
+        margin-top: 20PX;
+        padding: 10PX 20PX;
+        border: 0PX SOLID white;
+        border-radius: 3PX;
+    }
+
+    .back {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        background-color: rgba(red, green, blue, 0);
+        right: 10%;
+        bottom: 5%px;
+        display: flex;
+        
+    }
+    .imgs{
+        position: absolute;
+        right: 10%;
+        top: 5%;
+       
+    }
+    .imgs img{
+        align-self: flex-end;
+        width: 260px;
+    }
+    .imgs1 img{
+        position: absolute;
+        right: 390px;
+         width: 50px;
+        bottom: 250px;
+        }
+    .imgs2 img{
+        position: absolute;
+        right: 90px;
+        width: 50px;
+        bottom:120px ;
+    }
+    .imgs3 img{
+        position: absolute;
+        width: 50px;
+        right: 380px;
+        bottom: 80px;
+    }
+    .circle,
+    .circle1,
+    .circle2,
+    .circle3 {
+        position: absolute;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .circle {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        background-color: #003273;
+    }
+
+    .circle1 {
+        width: 270px;
+        height: 270px;
+        border-radius: 50%;
+        background-color: #003d8c;
+    }
+
+    .circle2 {
+        width: 240px;
+        height: 240px;
+        border-radius: 50%;
+        background-color: #0049a6;
+    }
+
+    .circle3 {
+        width: 210px;
+        height: 210px;
+        border-radius: 50%;
+        background-color: #2d6fc2;
+    }
+
+    nav {
+        display: flex;
+        width: 100%;
+        height: 70px;
+        background-color: #002759;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .img {
+        display: flex;
+        object-fit: fill;
+        flex: 1;
+        justify-content: flex-start;
+        align-items: center;
+        padding-inline-start: 70px;
+    }
+
+    .img img {
+        object-fit: cover;
+        width: 46%;
+    }
+
+    .service {
+        display: flex;
+        list-style-type: none;
+        flex: 2;
+        justify-content: space-around;
+    }
+
+    .service li {
+        font-size: 12;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 600;
+        color: white;
+        padding: 10px;
+    }
+
+    .our {
+        height: 73px;
+        width: 87%;
+        background-color: rgb(255, 255, 255);
+        position: absolute;
+        bottom: -35px;
+        left: 77px;
+        display: flex;
+        justify-content: space-around;
+        border-radius: 7px;
+        box-shadow: 0px 0px 7px 0px rgb(104, 100, 100);
+    }`
+
+    .age-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 3px 0px 6px 0px rgba(49, 48, 48, 0.3);
+        padding-inline: 104px;
+      }
+     .num {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1;
+        color: #090987;
+    }
+
+    .text {
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(72, 68, 68);
+        font-weight: 600;
+        font-size: smaller;
+    }
+
+    .foot {
+        background-color: rgb(255, 255, 255);
+        flex: 1;
+        width: 100%;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        
+}
+  .foot h1{
+    color: #0d0d52;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-bottom: 5px;
+    margin-top: 20px;
+  }
+  .foot p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: small;
+    font-weight: 300;
+    color: rgb(56, 54, 54);
+  }
+</style>
+
+<body>
+    <div class="container">
+        <div class="main">
+            <nav>
+                <div class="img">
+                    <img src="./image/Screenshot 2025-11-12 073600.png" alt="">
+                </div>
+                <div class="service">
+                    <li>SERVICES</li>
+                    <li>PORTFOLIO</li>
+                    <li>INSIGHTS</li>
+                    <li>CAREERS</li>
+                    <li>COMPANY</li>
+                    <li style="border: 1px solid white;
+                    background-color: white;
+                    color: black;
+                    padding: 10px;
+                    border-radius: 5px;">Contact</li>
+                </div>
+            </nav>
+            <div class="content">
+                <h1>Agile Expert For Quality,<br>
+                    Rapid, and Economical<br>
+                    Software Solutions</h1>
+                <p>Our team excels in Node.js, NestJS, React, Next.js, Python, Java, Laravel,<br>
+
+                    Android, iOS, React Native, Flutter, and more. Seamlessly integrate our experts into your projects
+                    for exceptional results.</p>
+                <button>CALL NOW</button>
+            </div>
+
+            <div class="back">
+                <div class="circle">
+                    <div class="circle1">
+                        <div class="circle2">
+                            <div class="circle3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+             <div class="imgs">
+                    <img src="./image/wepik-export-20231012061401CR7x-1024x1536.png" alt="sugam">
+                </div>
+                 <div class="imgs1">
+                    <img src="./image/Group-37326.svg" alt="hgy">
+                </div>
+                 <div class="imgs2">
+                    <img src="./image/Group-37328.png" alt="helo">
+                </div>
+                 <div class="imgs3">
+                    <img src="./image/Group-3.svg" alt="hai">
+                </div>
+
+
+            <div class="our">
+                <div class="age-box">
+                    <span class="num">4+</span>
+                    <span class="text">Years</span>
+                </div>
+                <div class="age-box">
+                    <span class="num">33+</span>
+                    <span class="text">Clients</span>
+                </div>
+                <div class="age-box">
+                    <span class="num">45+</span>
+                    <span class="text">Projects</span>
+                </div>
+                <div class="age-box" style="box-shadow: none;">
+                    <span class="num">50+</span>
+                    <span class="text">Engineers</span>
+                </div>
+            </div>
+
+        </div>
+         <div class="foot">
+            <h1>Our Services</h1>
+            <p>At Kiebot, were dedicated to delivering excellence in a wide range of services to meet your unique needs. Explore our comprehensive offerings <br>and discover Kiebot’s approach, which sets us apart in the context of each service :</p>
+         </div>
+        </div>
+</body>
+
+</html>
